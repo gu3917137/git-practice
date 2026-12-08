@@ -1,4 +1,7 @@
-# git-practice
+# git-practice主干改一次标题
+
+# git-practice分支改
+
 
 用来练 Git 和 GitHub 操作的练习仓库。
 
@@ -16,3 +19,5 @@
 - [ ] clone 到另一个文件夹，改完再 pull 回来
 - [ ] 开分支、合并、解决一次冲突
 - [ ] 提一个 Pull Request
+这一行来自分支
+这一行准备走PR合并
