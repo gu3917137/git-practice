@@ -1,4 +1,4 @@
-# git-practice
+# git-practice分支改的标题
 
 用来练 Git 和 GitHub 操作的练习仓库。
 
@@ -15,4 +15,5 @@
 - [ ] 把改动分成几次提交，而不是一次全提交
 - [ ] clone 到另一个文件夹，改完再 pull 回来
 - [ ] 开分支、合并、解决一次冲突
-- [ ] 提一个 Pull Request这一行来自分支
+- [ ] 提一个 Pull Request
+这一行来自分支
